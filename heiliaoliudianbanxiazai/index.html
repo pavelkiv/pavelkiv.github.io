@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料六点半下载_每日资讯速递工具_黑料内幕爆料平台</title>
+<meta name="description" content="黑料六点半下载官方入口，提供每日六点半准时推送的资讯速递与内幕爆料工具，支持安卓与苹果双端安装，安全可靠，更新迅速。">
+<meta name="keywords" content="黑料六点半下载,黑料六点半,黑料内幕,资讯速递,爆料平台">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.heiliao630.example/">
+<meta property="og:title" content="黑料六点半下载_每日资讯速递工具_黑料内幕爆料平台">
+<meta property="og:description" content="黑料六点半下载官方入口，每日六点半准时推送资讯速递与内幕爆料，双端安装，安全可靠。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f88b8;
+  --brand-dark:#123c58;
+  --accent:#d98a2b;
+  --accent-2:#f0b45f;
+  --ink:#152430;
+  --ink-2:#3d5464;
+  --muted:#6f8494;
+  --line:#d9e3ea;
+  --bg:#f2f7fa;
+  --bg-2:#e6eff5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,60,88,.09);
+  --shadow-sm:0 4px 14px rgba(18,60,88,.07);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;}
+h1{letter-spacing:.5px;}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+section{padding:clamp(48px,7vw,86px) 0;}
+.sec-head{max-width:760px;margin-bottom:32px;}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-dark);}
+.sec-head p{color:var(--muted);font-size:1rem;}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;color:var(--brand-dark);
+  display:flex;align-items:center;gap:10px;letter-spacing:1px;
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark);}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 5px 14px rgba(47,136,184,.35);
+}
+.nav-links{list-style:none;display:flex;gap:6px;margin:0;padding:0;align-items:center;}
+.nav-links a{
+  display:block;padding:8px 14px;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--bg-2);color:var(--brand-dark);text-decoration:none;}
+.nav-links a.active{background:var(--brand);color:#fff;}
+.nav-right{display:flex;align-items:center;gap:12px;}
+.cta-btn{
+  display:inline-block;padding:10px 20px;border-radius:12px;font-weight:700;font-size:.95rem;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#3a2205;
+  box-shadow:0 6px 18px rgba(217,138,43,.32);transition:.22s;
+}
+.cta-btn:hover{transform:translateY(-2px);color:#3a2205;text-decoration:none;}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);cursor:pointer;font-size:1.15rem;color:var(--brand-dark);
+}
+.nav-toggle:focus{outline:3px solid rgba(47,136,184,.4);}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 82% 8%,rgba(47,136,184,.20),transparent 62%),
+    radial-gradient(760px 420px at 6% 92%,rgba(217,138,43,.16),transparent 60%),
+    linear-gradient(180deg,#fbfdff,var(--bg));
+  padding-top:clamp(44px,6vw,72px);
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(24px,4vw,54px);align-items:center;}
+.hero h1{font-size:clamp(1.85rem,4.6vw,2.9rem);color:var(--brand-dark);}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px;}
+.btn-primary{
+  padding:14px 28px;border-radius:14px;font-weight:700;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  box-shadow:0 10px 26px rgba(31,95,139,.30);transition:.24s;border:none;cursor:pointer;font-size:1rem;
+}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;text-decoration:none;box-shadow:0 14px 32px rgba(31,95,139,.38);}
+.btn-ghost{
+  padding:14px 26px;border-radius:14px;font-weight:700;font-size:1rem;
+  border:1.6px solid var(--brand);color:var(--brand-dark);background:#fff;transition:.24s;cursor:pointer;
+}
+.btn-ghost:hover{background:var(--brand);color:#fff;text-decoration:none;}
+.hero-stats{display:flex;gap:clamp(18px,4vw,42px);margin-top:34px;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2;}
+.hero-stats div span{font-size:.86rem;color:var(--muted);}
+.hero-card{
+  background:var(--card);border-radius:22px;padding:26px;box-shadow:var(--shadow);
+  border:1px solid var(--line);position:relative;overflow:hidden;
+}
+.hero-card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:5px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+.app-row{display:flex;align-items:center;gap:14px;margin-bottom:18px;}
+.app-icon{
+  width:58px;height:58px;border-radius:16px;flex:none;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:1.4rem;
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand-2));
+}
+.app-row h3{margin:0;font-size:1.1rem;color:var(--brand-dark);}
+.app-row p{margin:0;font-size:.86rem;color:var(--muted);}
+.spec-list{list-style:none;margin:0 0 18px;padding:0;font-size:.93rem;}
+.spec-list li{
+  display:flex;justify-content:space-between;gap:12px;
+  padding:9px 0;border-bottom:1px dashed var(--line);color:var(--ink-2);
+}
+.spec-list li span:last-child{color:var(--brand-dark);font-weight:700;}
+.dl-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.dl-btn{
+  text-align:center;padding:12px 10px;border-radius:13px;font-weight:700;font-size:.95rem;
+  border:1px solid var(--line);background:var(--bg);color:var(--brand-dark);transition:.22s;
+}
+.dl-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);text-decoration:none;}
+
+/* search */
+.search-bar{
+  display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;
+}
+.search-bar input{
+  flex:1 1 240px;min-width:0;padding:13px 16px;border-radius:13px;border:1.6px solid var(--line);
+  background:#fff;font-size:.97rem;color:var(--ink);transition:.2s;
+}
+.search-bar input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,136,184,.14);}
+.tag-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.tag{
+  padding:7px 16px;border-radius:999px;border:1.4px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;}
+
+/* cards */
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;transition:transform .26s,box-shadow .26s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card figure{margin:0;overflow:hidden;background:var(--bg-2);}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.06);}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;color:var(--brand-dark);}
+.card-body p{font-size:.92rem;color:var(--ink-2);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;font-size:.82rem;color:var(--muted);}
+.badge{background:var(--bg-2);color:var(--brand-dark);padding:3px 10px;border-radius:999px;font-size:.76rem;font-weight:700;}
+.card-actions{display:flex;gap:10px;margin-top:14px;}
+.mini-btn{
+  flex:1;padding:8px 10px;border-radius:10px;border:1.4px solid var(--line);background:#fff;
+  font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.liked{background:#fff1f2;border-color:#ef8a92;color:#c23a47;}
+.mini-btn.saved{background:#eef8f1;border-color:#7fc098;color:#217a48;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:36px 16px;
+  border:1.5px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* intro / two-col */
+.alt{background:linear-gradient(180deg,var(--bg-2),var(--bg));}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,48px);align-items:center;}
+.intro-panel{
+  background:var(--card);border-radius:20px;padding:clamp(22px,3.4vw,36px);
+  border:1px solid var(--line);box-shadow:var(--shadow-sm);
+}
+.intro-panel h3{color:var(--brand-dark);font-size:1.15rem;}
+.feature-list{list-style:none;padding:0;margin:0;}
+.feature-list li{
+  position:relative;padding:10px 0 10px 30px;border-bottom:1px solid var(--line);
+  font-size:.95rem;color:var(--ink-2);
+}
+.feature-list li:last-child{border-bottom:none;}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;top:10px;color:var(--accent);font-weight:800;
+}
+.intro-fig img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;}
+.step{
+  background:var(--card);border-radius:var(--radius);padding:24px 22px;border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);transition:.25s;
+}
+.step:hover{border-color:var(--brand-2);transform:translateY(-4px);}
+.step .num{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));margin-bottom:14px;
+}
+.step h3{font-size:1.02rem;color:var(--brand-dark);}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:900px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:16px 20px;cursor:pointer;
+  font-size:.99rem;font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;gap:14px;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--bg);}
+.faq-q .ico{transition:transform .25s;color:var(--accent);font-size:1.2rem;line-height:1;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:16px;}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#cfe2ee;padding:56px 0 26px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(22px,4vw,44px);}
+.site-footer .logo{color:#fff;}
+.site-footer .logo .mark{background:linear-gradient(135deg,var(--brand-2),var(--accent));}
+.site-footer p{font-size:.9rem;color:#a9c5d7;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+.footer-list{list-style:none;padding:0;margin:0;display:grid;gap:9px;}
+.footer-list a{color:#a9c5d7;font-size:.9rem;transition:.2s;}
+.footer-list a:hover{color:#fff;text-decoration:none;}
+.footer-bottom{
+  margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8fb0c4;
+}
+.copy-toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:11px 22px;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.copy-toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:14px;border:none;
+  background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:0 10px 24px rgba(31,95,139,.35);z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .two-col{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:4px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:12px 4vw 18px;box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.28s;
+    margin:0;
+  }
+  .nav-links.open{max-height:420px;opacity:1;visibility:visible;}
+  .nav-links a{padding:12px 14px;border-radius:12px;}
+  .nav-right .cta-btn{display:none;}
+  .dl-btns{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  body{font-size:15px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="黑料六点半下载 首页">
+      <span class="mark" aria-hidden="true">六</span>
+      黑料六点半下载
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#overview">产品概览</a></li>
+        <li><a href="#hot">热门内容</a></li>
+        <li><a href="#install">下载安装</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a class="cta-btn" href="#install">立即下载</a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Daily Briefing · 06:30</span>
+        <h1>黑料六点半下载：<em>每天六点半</em>，把当日资讯速递送到你手上</h1>
+        <p class="hero-lead">
+          黑料六点半下载是一款面向移动端的资讯速递工具。每天清晨六点半，它会把整理好的内幕爆料、行业动向与深度点评汇成一份清晰的早报，
+          让你在通勤路上用十分钟掌握昨晚到今天的新鲜事。
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#install">获取安装包</a>
+          <a class="btn-ghost" href="#overview">查看功能说明</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>06:30</strong><span>每日准点推送</span></div>
+          <div><strong>1200万+</strong><span>累计下载安装</span></div>
+          <div><strong>4.8 分</strong><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="客户端参数">
+        <div class="app-row">
+          <div class="app-icon" aria-hidden="true">630</div>
+          <div>
+            <h3>黑料六点半客户端</h3>
+            <p>版本 6.3.0 · 2026/12/24 更新</p>
+          </div>
+        </div>
+        <ul class="spec-list">
+          <li><span>适用系统</span><span>Android / iOS</span></li>
+          <li><span>安装包大小</span><span>约 46.8 MB</span></li>
+          <li><span>推送时间</span><span>每日 06:30</span></li>
+          <li><span>更新频率</span><span>每周一次</span></li>
+          <li><span>安全检测</span><span>已通过</span></li>
+        </ul>
+        <div class="dl-btns">
+          <a class="dl-btn" href="#install">安卓版下载</a>
+          <a class="dl-btn" href="#install">苹果版下载</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Product Overview</span>
+        <h2>黑料六点半下载后，你能得到什么</h2>
+        <p>从内容采集到终端呈现，黑料六点半把复杂的信息流压缩成一份可读性更高的晨间速报，兼顾广度与深度。</p>
+      </div>
+      <div class="two-col">
+        <div class="intro-panel">
+          <h3>一份被整理过的早报，而不是一堆推送</h3>
+          <p>
+            很多资讯工具并不缺信息，缺的是筛选与排序。黑料六点半下载完成后，客户端会在凌晨完成聚合与校对，
+            由编辑团队与算法共同完成去重、归类和摘要提炼，最终在清晨六点半生成当日的「速递卡组」。
+          </p>
+          <ul class="feature-list">
+            <li>每日固定时段推送，节奏稳定，不打扰夜间休息</li>
+            <li>每条内容附来源说明与要点摘要，阅读成本更低</li>
+            <li>支持话题折叠，重要的展开看，不重要的快速划过</li>
+            <li>离线缓存机制，弱网环境下仍可翻阅历史早报</li>
+            <li>一键复制链接与收藏夹，方便后续二次整理</li>
+          </ul>
+        </div>
+        <figure class="intro-fig">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=70"
+               alt="黑料六点半下载客户端展示的清晨资讯速递界面" loading="lazy" width="1200" height="800">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="hot">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Today's Feed</span>
+        <h2>今日速递卡组与话题筛选</h2>
+        <p>下面是本轮黑料六点半下载后的速递摘录。输入关键词可即时过滤，点标签可切换话题分类；点赞与收藏会保留在当前会话中。</p>
+      </div>
+
+      <div class="search-bar" role="search">
+        <input id="searchInput" type="search" placeholder="搜索话题、人物或事件，例如：行业 爆料 早报" aria-label="搜索速递内容">
+        <button class="btn-ghost" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="tag-row" id="tagRow" role="group" aria-label="话题标签筛选">
+        <button class="tag active" data-tag="all" type="button">全部</button>
+        <button class="tag" data-tag="内幕" type="button">内幕</button>
+        <button class="tag" data-tag="行业" type="button">行业</button>
+        <button class="tag" data-tag="人物" type="button">人物</button>
+        <button class="tag" data-tag="现场" type="button">现场</button>
+      </div>
+
+      <div class="grid-cards" id="feedGrid">
+        <article class="card" data-tag="内幕" data-keywords="爆料 内幕 供应链 复盘">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70"
+                 alt="黑料六点半内幕爆料栏目中的供应链复盘报道配图" loading="lazy" width="900" height="560">
+          </figure>
+          <div class="card-body">
+            <span class="badge">内幕</span>
+            <h3>某消费品牌供应链调价传闻复盘</h3>
+            <p>多方信源交叉印证后，调价窗口被推迟两周。速递中整理了时间线与关键节点，便于判断后续动作。</p>
+            <div class="card-meta"><span>06:30 推送</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>128</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="行业" data-keywords="行业 观察 数据 趋势">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70"
+                 alt="黑料六点半行业观察栏目中的数据趋势分析配图" loading="lazy" width="900" height="560">
+          </figure>
+          <div class="card-body">
+            <span class="badge">行业</span>
+            <h3>三条线看懂年末内容分发的新变化</h3>
+            <p>推荐机制调整后，中小创作者的曝光曲线出现明显拐点。速递用三张图说明变化背后的算法倾向。</p>
+            <div class="card-meta"><span>06:30 推送</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>96</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人物" data-keywords="人物 专访 观点 创作者">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70"
+                 alt="黑料六点半人物专访栏目中的受访者肖像配图" loading="lazy" width="900" height="560">
+          </figure>
+          <div class="card-body">
+            <span class="badge">人物</span>
+            <h3>一位内容校对员的清晨六点半</h3>
+            <p>在推送发出前的四十分钟里，她要完成两百条摘要核对。这篇记录还原了速递背后的手工环节。</p>
+            <div class="card-meta"><span>06:30 推送</span><span>阅读 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>174</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="现场" data-keywords="现场 发布 会 记录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=900&q=70"
+                 alt="黑料六点半现场记录栏目中的发布会现场配图" loading="lazy" width="900" height="560">
+          </figure>
+          <div class="card-body">
+            <span class="badge">现场</span>
+            <h3>年末发布会的三个未被写进通稿的细节</h3>
+            <p>从座次安排到提问顺序，现场记录补充了通稿之外的观察，速递做了逐条标注与说明。</p>
+            <div class="card-meta"><span>06:30 推送</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>88</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="内幕" data-keywords="内幕 合作 谈判 项目">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70"
+                 alt="黑料六点半项目内幕栏目中的团队协作场景配图" loading="lazy" width="900" height="560">
+          </figure>
+          <div class="card-body">
+            <span class="badge">内幕</span>
+            <h3>一次被推迟三次的合作谈判还原</h3>
+            <p>双方在版权归属上反复拉扯，最终以分阶段条款收尾。速递给出谈判时间轴的完整梳理。</p>
+            <div class="card-meta"><span>06:30 推送</span><span>阅读 6 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>142</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="行业" data-keywords="行业 工具 效率 下载">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=70"
+                 alt="黑料六点半下载后移动端早报阅读体验配图" loading="lazy" width="900" height="560">
+          </figure>
+          <div class="card-body">
+            <span class="badge">行业</span>
+            <h3>移动端早报阅读体验的六个细节</h3>
+            <p>字号、行距、折叠层级与离线缓存，是黑料六点半下载后最常被提到的体验点，本文逐项说明。</p>
+            <div class="card-meta"><span>06:30 推送</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>113</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有匹配的速递内容，换个关键词或标签试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Get Started</span>
+        <h2>黑料六点半下载与安装：三步完成</h2>
+        <p>整个流程大约需要两分钟。下载完成后首次启动会自动完成内容初始化，无需额外配置。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num" aria-hidden="true">1</div>
+          <h3>选择安装包</h3>
+          <p>根据手机系统选择安卓或苹果版本。安卓包约 46.8 MB，苹果版通过描述文件方式安装，全程不索取多余权限。</p>
+        </div>
+        <div class="step">
+          <div class="num" aria-hidden="true">2</div>
+          <h3>完成安装并授权</h3>
+          <p>安装过程中如出现系统提示，按引导允许「安装未知来源应用」即可。苹果端需在设置中信任描述文件。</p>
+        </div>
+        <div class="step">
+          <div class="num" aria-hidden="true">3</div>
+          <h3>开启六点半推送</h3>
+          <p>首次启动后打开通知权限，客户端会在每日六点半准时送达当日速递，也可在设置中改成自愿查看模式。</p>
+        </div>
+      </div>
+      <div class="intro-panel" style="margin-top:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;">
+        <div>
+          <h3 style="margin-bottom:6px;">想把本页分享给朋友？</h3>
+          <p style="margin:0;color:var(--muted);font-size:.93rem;">复制链接后可直接粘贴到聊天窗口，对方打开即可查看下载说明。</p>
+        </div>
+        <button class="btn-primary" id="copyBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于黑料六点半下载的常见问题</h2>
+        <p>点击问题即可展开查看解答，内容会随版本更新同步调整。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">
+            <span>黑料六点半下载是否支持所有手机型号？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>目前支持 Android 8.0 及以上与 iOS 13 及以上系统。较老的设备建议使用轻量模式，客户端会自动关闭部分动效以降低占用。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>六点半推送可以自行调整时间吗？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>可以。默认时间为每日 06:30，进入「我的 - 推送设置」可改为 07:00、07:30 或仅手动查看，改动即时生效。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>下载后一直提示更新失败怎么办？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>多数情况与网络环境有关。建议切换到稳定网络后重试，或清理客户端缓存。若仍失败，可在设置中手动覆盖安装最新安装包。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>速递内容会保留多久？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>客户端本地会保留最近 30 天的速递内容，收藏夹中的条目不受时间限制。已读内容会被自动归档，可在归档列表中随时调取。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>收藏的内容如何导出整理？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>在收藏夹中长按条目即可生成纯文本摘录，支持一键复制到备忘录或其他笔记工具，便于后续按主题归类。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top">
+          <span class="mark" aria-hidden="true">六</span>
+          黑料六点半下载
+        </a>
+        <p style="margin-top:14px;">专注每日清晨资讯速递的移动端工具，每天六点半，把值得知道的事送到你手上。内容以公开信源整理为主，力求清晰、克制、可核对。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul class="footer-list">
+          <li><a href="#top">首页</a></li>
+          <li><a href="#overview">产品概览</a></li>
+          <li><a href="#hot">热门内容</a></li>
+          <li><a href="#install">下载安装</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul class="footer-list">
+          <li><a href="#install">安卓版下载说明</a></li>
+          <li><a href="#install">苹果版下载说明</a></li>
+          <li><a href="#faq">推送时间设置</a></li>
+          <li><a href="#faq">收藏与导出</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料六点半下载 · 保留所有权利</span>
+      <span>页面更新日期：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="copy-toast" id="toast" role="status" aria-live="polite">链接已复制</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"黑料六点半下载",
+  "alternateName":"黑料六点半",
+  "applicationCategory":"NewsApplication",
+  "operatingSystem":"Android, iOS",
+  "description":"黑料六点半下载是一款每日六点半推送资讯速递与内幕爆料的移动端工具，支持安卓与苹果双端安装。",
+  "softwareVersion":"6.3.0",
+  "fileSize":"46.8MB",
+  "datePublished":"2026-12-24",
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.8",
+    "ratingCount":"128400",
+    "bestRating":"5"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑料六点半下载",
+    "url":"https://www.heiliao630.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#feedGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#tagRow .tag'));
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOK = (currentTag === 'all') || (tag === currentTag);
+      var qOK = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = tagOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      currentTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    currentTag = 'all';
+    tags.forEach(function(x){ x.classList.toggle('active', x.getAttribute('data-tag') === 'all'); });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞 / 收藏 状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 + Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var activeId = sections[0] ? sections[0].id : 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) activeId = sec.id;
+    });
+    if(activeId === 'top') activeId = 'top';
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + activeId);
+    });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
